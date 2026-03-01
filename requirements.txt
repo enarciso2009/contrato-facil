@@ -1,0 +1,8 @@
+altgraph==0.17.5
+charset-normalizer==3.4.4
+packaging==26.0
+pillow==12.1.1
+pyinstaller==6.19.0
+pyinstaller-hooks-contrib==2026.1
+reportlab==4.4.10
+setuptools==82.0.0

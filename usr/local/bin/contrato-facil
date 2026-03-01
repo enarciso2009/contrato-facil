@@ -1,0 +1,3 @@
+#!/bi/bash
+
+python3 /opt/contrato-facil/main.py

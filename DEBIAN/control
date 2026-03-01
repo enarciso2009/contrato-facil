@@ -1,0 +1,9 @@
+Package: contrato-facil
+Version: 1.0
+Section: base
+Priority: optional
+Architecture: amd64
+Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, python3-reportlab
+Maintainer: Everton Narciso <enarcisolinux@email.com>
+Description: Sistema de geração de contratos em PDF
+ Aplicação desktop para geração automatizada de contratos.
